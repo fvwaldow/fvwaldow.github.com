@@ -39,9 +39,9 @@ _styles: |
 
 I am a PhD student in Economics at the [German Institute for Economic Research](https://www.diw.de/en) (DIW Berlin) and the [Humboldt University of Berlin](https://www.hu-berlin.de/en). My research sits at the intersection of spatial and transportation economics, with a methodological focus on causal inference and networks.
 
-Before joining DIW, I completed an M.Sc. in Economics at the [University of Bonn](https://www.uni-bonn.de/en/home?set_language=en) and the [Toulouse School of Economics](https://www.tse-fr.eu/), and a B.Sc. in Politics and Economics at the [University of Potsdam](https://www.uni-potsdam.de/en/university-of-potsdam).
+Before joining DIW, I completed an M.Sc. in Economics at the [University of Bonn](https://www.uni-bonn.de/en/home?set_language=en) including studying at the [Toulouse School of Economics](https://www.tse-fr.eu/), and a B.Sc. in Politics and Economics at the [University of Potsdam](https://www.uni-potsdam.de/en/university-of-potsdam).
 
-My current work studies markets, spatial networks, and the effects of transport policies, with methodological interests in econometric theory for causal inference.
+My current work studies spatial networks, markets, and the effects of transportation policies, with methodological interests in econometric theory for causal inference.
 
 See my [research]({{ '/publications/' | relative_url }}) for papers and ongoing projects.
 
